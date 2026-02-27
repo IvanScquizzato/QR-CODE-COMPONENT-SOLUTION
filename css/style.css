@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --font-family: "Outfit", sans-serif;
+    --bg-color: hsl(212, 45%, 89%);
+    --div-color: hsl(216, 15%, 48%);
+    --h2-weight: 700; 
+    --p-weight:400;
+    --font-size-h2: 20px;
+    --font-size-p:15px;
+    --font-color-p:hsl(216, 15%, 48%);
+    --font-color-h2:hsl(218, 44%, 22%);
+    --border-radius-card:20px;
+    --border-radius-img:10px;
+    --card-padding: 15px;
+}
+
+body{
+    background-color: var(--bg-color);
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 85%;
+    height: auto;
+    background-color: white;
+    border-radius: var(--border-radius-card);
+    padding: var(--card-padding);
+    padding-bottom: 40px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.attribution{
+    display:none;
+}
+.card__img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--border-radius-img);
+}
+
+.card__h2{
+    margin: var(--font-size-h2) 5%;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: var(--h2-weight);
+    font-size: var(--font-size-h2);
+    color:var(--font-color-h2);
+}
+
+.card__p{
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: var(--p-weight);
+    font-size: var(--font-size-p);
+    margin: 0 5%;
+    color:var(--font-color-p);
+}
+
+
+
+@media screen and (min-width:376px){
+    .card{
+        width:300px;
+    }
+}
+
+
+@media screen and (min-width:1440px){
+    .card{
+        width: 400px;
+    }
+    :root{
+        --font-size-h2: 25px;
+        --font-size-p:20px;
+    }
+}
+
+@media screen and  (max-width: 1023px) and (orientation: landscape)  {
+    .card{
+        width: 200px;
+    }
+    :root{
+        --font-size-h2: 12px;
+        --font-size-p:12px;
+    }
+}
